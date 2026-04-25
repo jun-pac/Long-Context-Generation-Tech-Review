@@ -1,0 +1,247 @@
+[Info] SLURM provided CUDA_VISIBLE_DEVICES=0,1,2,3
+/u/spark35/.venvs/slm_lm/lib64/python3.9/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+[Info] Auto placement lm_device_map model=Qwen/Qwen2.5-7B-Instruct requested=balanced_low_0 assigned_gpus=[0] device_map=cuda:0 per_gpu_budget_gib=31.5
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.89s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.87s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.87s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.81s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.84s/it]
+[Info] Loaded Qwen/Qwen2.5-7B-Instruct with device_map=cuda:0 -> cuda:0 (1)
+Preprocessing time: 19.97s | Retrieval build: 3.00s
+[1/100] docs=20 tokens=2574 words=1667 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.0000 avg_f1=0.0000 | elapsed=4.8s
+[2/100] docs=20 tokens=2603 words=1702 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.0000 avg_f1=0.0000 | elapsed=9.9s
+[3/100] docs=20 tokens=2908 words=1982 supporting_facts=5 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.3333 avg_f1=0.3333 | elapsed=14.5s
+[4/100] docs=20 tokens=2267 words=1404 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.5000 avg_f1=0.5000 | elapsed=19.2s
+[5/100] docs=20 tokens=3074 words=2104 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.6000 avg_f1=0.6000 | elapsed=24.7s
+[6/100] docs=20 tokens=2731 words=1691 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.5000 avg_f1=0.5000 | elapsed=29.6s
+[7/100] docs=20 tokens=3143 words=2035 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.3077 | avg_em=0.4286 avg_f1=0.4725 | elapsed=35.1s
+[8/100] docs=20 tokens=4219 words=3064 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.3750 avg_f1=0.4135 | elapsed=45.5s
+[9/100] docs=20 tokens=2346 words=1519 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.6667 | avg_em=0.3333 avg_f1=0.4416 | elapsed=49.9s
+[10/100] docs=20 tokens=3036 words=2158 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.3000 avg_f1=0.3974 | elapsed=55.5s
+[11/100] docs=20 tokens=3042 words=2224 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0471 | avg_em=0.2727 avg_f1=0.3656 | elapsed=60.6s
+[12/100] docs=20 tokens=2629 words=1631 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.3333 avg_f1=0.4185 | elapsed=65.7s
+[13/100] docs=20 tokens=2820 words=1938 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.3077 avg_f1=0.3863 | elapsed=70.5s
+[14/100] docs=20 tokens=4210 words=3244 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.5000 | avg_em=0.2857 avg_f1=0.3944 | elapsed=80.9s
+[15/100] docs=20 tokens=2108 words=1412 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.2857 | avg_em=0.2667 avg_f1=0.3871 | elapsed=85.3s
+[16/100] docs=20 tokens=3557 words=2482 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2500 avg_f1=0.3629 | elapsed=90.3s
+[17/100] docs=20 tokens=2731 words=1819 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.5455 | avg_em=0.2353 avg_f1=0.3737 | elapsed=94.8s
+[18/100] docs=20 tokens=2801 words=1687 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2222 avg_f1=0.3529 | elapsed=99.7s
+[19/100] docs=20 tokens=3034 words=2069 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.3333 | avg_em=0.2105 avg_f1=0.3519 | elapsed=104.7s
+[20/100] docs=20 tokens=1927 words=1212 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.2500 | avg_em=0.2000 avg_f1=0.3468 | elapsed=109.0s
+[21/100] docs=20 tokens=2818 words=1845 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.2381 avg_f1=0.3779 | elapsed=113.7s
+[22/100] docs=20 tokens=3067 words=2058 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2273 avg_f1=0.3607 | elapsed=118.5s
+[23/100] docs=20 tokens=3030 words=2177 supporting_facts=4 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.3158 | avg_em=0.2174 avg_f1=0.3588 | elapsed=123.9s
+[24/100] docs=20 tokens=2523 words=1798 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2083 avg_f1=0.3438 | elapsed=128.4s
+[25/100] docs=20 tokens=2806 words=1907 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2000 avg_f1=0.3301 | elapsed=133.4s
+[26/100] docs=20 tokens=2925 words=1920 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.6667 | avg_em=0.1923 avg_f1=0.3430 | elapsed=138.5s
+[27/100] docs=20 tokens=3554 words=2254 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.2222 avg_f1=0.3673 | elapsed=143.8s
+[28/100] docs=20 tokens=2655 words=1817 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2143 avg_f1=0.3542 | elapsed=148.3s
+[29/100] docs=20 tokens=2737 words=1825 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2069 avg_f1=0.3420 | elapsed=152.8s
+[30/100] docs=20 tokens=2601 words=1709 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.2333 avg_f1=0.3639 | elapsed=157.9s
+[31/100] docs=20 tokens=2818 words=1891 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2258 avg_f1=0.3522 | elapsed=162.5s
+[32/100] docs=20 tokens=2309 words=1545 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2188 avg_f1=0.3412 | elapsed=167.1s
+[33/100] docs=20 tokens=2390 words=1511 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2121 avg_f1=0.3309 | elapsed=171.9s
+[34/100] docs=20 tokens=3608 words=2479 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.1250 | avg_em=0.2059 avg_f1=0.3248 | elapsed=176.8s
+[35/100] docs=20 tokens=2915 words=1974 supporting_facts=4 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2000 avg_f1=0.3155 | elapsed=181.8s
+[36/100] docs=20 tokens=3929 words=2628 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.1944 avg_f1=0.3068 | elapsed=187.2s
+[37/100] docs=20 tokens=2996 words=1934 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.1892 avg_f1=0.2985 | elapsed=192.1s
+[38/100] docs=20 tokens=2622 words=1884 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.5455 | avg_em=0.1842 avg_f1=0.3050 | elapsed=196.9s
+[39/100] docs=20 tokens=3209 words=2110 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.2051 avg_f1=0.3228 | elapsed=202.0s
+[40/100] docs=20 tokens=3150 words=2191 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.2250 avg_f1=0.3397 | elapsed=206.8s
+[41/100] docs=20 tokens=3229 words=2298 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2195 avg_f1=0.3314 | elapsed=211.8s
+[42/100] docs=20 tokens=2289 words=1501 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2143 avg_f1=0.3235 | elapsed=217.0s
+[43/100] docs=20 tokens=3460 words=2213 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.2500 | avg_em=0.2093 avg_f1=0.3218 | elapsed=222.0s
+[44/100] docs=20 tokens=3295 words=2148 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0690 | avg_em=0.2045 avg_f1=0.3161 | elapsed=227.3s
+[45/100] docs=20 tokens=4108 words=3070 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.5000 | avg_em=0.2000 avg_f1=0.3202 | elapsed=234.6s
+[46/100] docs=20 tokens=2611 words=1748 supporting_facts=4 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.1957 avg_f1=0.3132 | elapsed=239.9s
+[47/100] docs=20 tokens=4017 words=2730 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.2128 avg_f1=0.3278 | elapsed=245.2s
+[48/100] docs=20 tokens=3540 words=2171 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2083 avg_f1=0.3210 | elapsed=250.5s
+[49/100] docs=20 tokens=2732 words=1976 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2041 avg_f1=0.3144 | elapsed=255.3s
+[50/100] docs=20 tokens=3099 words=2020 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.2200 avg_f1=0.3282 | elapsed=260.2s
+[51/100] docs=20 tokens=3023 words=1955 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0392 | avg_em=0.2157 avg_f1=0.3225 | elapsed=265.8s
+[52/100] docs=20 tokens=2614 words=1707 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2115 avg_f1=0.3163 | elapsed=270.7s
+[53/100] docs=20 tokens=3309 words=2038 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2075 avg_f1=0.3103 | elapsed=275.8s
+[54/100] docs=20 tokens=3198 words=2060 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.2222 avg_f1=0.3231 | elapsed=280.9s
+[55/100] docs=20 tokens=2988 words=1921 supporting_facts=4 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.4800 | avg_em=0.2182 avg_f1=0.3259 | elapsed=285.6s
+[56/100] docs=20 tokens=3424 words=2361 supporting_facts=4 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2143 avg_f1=0.3201 | elapsed=290.4s
+[57/100] docs=20 tokens=2465 words=1735 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2105 avg_f1=0.3145 | elapsed=294.9s
+[58/100] docs=20 tokens=2324 words=1534 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2069 avg_f1=0.3091 | elapsed=299.6s
+[59/100] docs=20 tokens=3213 words=1936 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2034 avg_f1=0.3038 | elapsed=304.8s
+[60/100] docs=20 tokens=2158 words=1298 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.2167 avg_f1=0.3155 | elapsed=309.2s
+[61/100] docs=20 tokens=4198 words=2811 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2131 avg_f1=0.3103 | elapsed=314.4s
+[62/100] docs=20 tokens=2973 words=1980 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2097 avg_f1=0.3053 | elapsed=319.4s
+[63/100] docs=20 tokens=2606 words=1706 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.3333 | avg_em=0.2063 avg_f1=0.3057 | elapsed=324.1s
+[64/100] docs=20 tokens=1808 words=1226 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2031 avg_f1=0.3009 | elapsed=328.5s
+[65/100] docs=20 tokens=2540 words=1795 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0482 | avg_em=0.2000 avg_f1=0.2971 | elapsed=333.4s
+[66/100] docs=20 tokens=2808 words=1902 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0290 | avg_em=0.1970 avg_f1=0.2930 | elapsed=338.2s
+[67/100] docs=20 tokens=4006 words=2366 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.1000 | avg_em=0.1940 avg_f1=0.2901 | elapsed=343.5s
+[68/100] docs=20 tokens=3402 words=2280 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.1912 avg_f1=0.2858 | elapsed=349.0s
+[69/100] docs=20 tokens=2443 words=1620 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.1884 avg_f1=0.2817 | elapsed=353.5s
+[70/100] docs=20 tokens=2590 words=1699 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.6667 | avg_em=0.1857 avg_f1=0.2872 | elapsed=358.3s
+[71/100] docs=20 tokens=2716 words=1900 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.1972 avg_f1=0.2972 | elapsed=362.8s
+[72/100] docs=20 tokens=2575 words=1547 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.1944 avg_f1=0.2931 | elapsed=367.4s
+[73/100] docs=20 tokens=3048 words=2217 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.4000 | avg_em=0.1918 avg_f1=0.2946 | elapsed=372.5s
+[74/100] docs=20 tokens=3018 words=1945 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.2027 avg_f1=0.3041 | elapsed=378.0s
+[75/100] docs=20 tokens=2501 words=1727 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.1111 | avg_em=0.2000 avg_f1=0.3015 | elapsed=382.6s
+[76/100] docs=20 tokens=2102 words=1309 supporting_facts=4 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.1974 avg_f1=0.2976 | elapsed=387.2s
+[77/100] docs=20 tokens=2435 words=1659 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0250 | avg_em=0.1948 avg_f1=0.2940 | elapsed=391.8s
+[78/100] docs=20 tokens=3407 words=2488 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.1923 avg_f1=0.2903 | elapsed=398.8s
+[79/100] docs=20 tokens=2495 words=1689 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0392 | avg_em=0.1899 avg_f1=0.2871 | elapsed=404.1s
+[80/100] docs=20 tokens=2602 words=1746 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.2000 avg_f1=0.2960 | elapsed=409.1s
+[81/100] docs=20 tokens=2164 words=1380 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.1975 avg_f1=0.2923 | elapsed=413.8s
+[82/100] docs=20 tokens=2656 words=1797 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.2073 avg_f1=0.3010 | elapsed=418.4s
+[83/100] docs=20 tokens=3300 words=2437 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0278 | avg_em=0.2048 avg_f1=0.2977 | elapsed=423.7s
+[84/100] docs=20 tokens=2243 words=1553 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0440 | avg_em=0.2024 avg_f1=0.2947 | elapsed=428.3s
+[85/100] docs=20 tokens=3326 words=2377 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.2118 avg_f1=0.3030 | elapsed=434.0s
+[86/100] docs=20 tokens=3280 words=2267 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2093 avg_f1=0.2994 | elapsed=438.8s
+[87/100] docs=20 tokens=2226 words=1475 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.2184 avg_f1=0.3075 | elapsed=443.3s
+[88/100] docs=20 tokens=2753 words=1971 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2159 avg_f1=0.3040 | elapsed=448.2s
+[89/100] docs=20 tokens=2374 words=1612 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2135 avg_f1=0.3006 | elapsed=453.1s
+[90/100] docs=20 tokens=2211 words=1503 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2111 avg_f1=0.2972 | elapsed=457.9s
+[91/100] docs=20 tokens=2346 words=1610 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0290 | avg_em=0.2088 avg_f1=0.2943 | elapsed=462.6s
+[92/100] docs=20 tokens=2235 words=1457 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.2174 avg_f1=0.3020 | elapsed=467.5s
+[93/100] docs=20 tokens=2009 words=1405 supporting_facts=4 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.1818 | avg_em=0.2151 avg_f1=0.3007 | elapsed=472.2s
+[94/100] docs=20 tokens=2521 words=1719 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0541 | avg_em=0.2128 avg_f1=0.2980 | elapsed=476.8s
+[95/100] docs=20 tokens=2210 words=1524 supporting_facts=4 hop=multihop
+mode=pced gate_weight=none em=1.0000 f1=1.0000 | avg_em=0.2211 avg_f1=0.3054 | elapsed=481.5s
+[96/100] docs=20 tokens=2234 words=1471 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.3636 | avg_em=0.2188 avg_f1=0.3060 | elapsed=486.0s
+[97/100] docs=20 tokens=3246 words=2343 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0204 | avg_em=0.2165 avg_f1=0.3031 | elapsed=491.4s
+[98/100] docs=20 tokens=2871 words=1730 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2143 avg_f1=0.3000 | elapsed=497.4s
+[99/100] docs=20 tokens=2942 words=1953 supporting_facts=3 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.0000 | avg_em=0.2121 avg_f1=0.2970 | elapsed=502.2s
+[100/100] docs=20 tokens=2016 words=1366 supporting_facts=2 hop=multihop
+mode=pced gate_weight=none em=0.0000 f1=0.5000 | avg_em=0.2100 avg_f1=0.2990 | elapsed=506.6s
+
+Summary: {
+  "pced": {
+    "em": 0.21,
+    "f1": 0.29900153019182296,
+    "avg_timing_s": {
+      "prefill_s": 0.6134865204454399,
+      "decode_s": 4.394457953782985,
+      "total_s": 5.007944474228425,
+      "count": 100
+    }
+  },
+  "supporting_facts": {
+    "pced": {
+      "onehop_f1": null,
+      "onehop_count": 0,
+      "multihop_f1": 0.29900153019182296,
+      "multihop_count": 100,
+      "f1_by_supporting_facts": {
+        "2": {
+          "f1": 0.2935904620881376,
+          "count": 67
+        },
+        "3": {
+          "f1": 0.30216601682394517,
+          "count": 24
+        },
+        "4": {
+          "f1": 0.24720095693779903,
+          "count": 8
+        },
+        "5": {
+          "f1": 1.0,
+          "count": 1
+        }
+      }
+    }
+  }
+}
+run_toy_experiments.sh: line 97: unexpected EOF while looking for matching `"'
